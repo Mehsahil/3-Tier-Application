@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Food Order</title>
+
+<style>
+
+body{
+background: linear-gradient(120deg,#ff7e5f,#feb47b);
+font-family: Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.box{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+width:300px;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+button{
+background:#ff5e62;
+color:white;
+border:none;
+padding:12px;
+width:100%;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Food Order</h2>
+
+<input id="name" placeholder="Item name">
+
+<input id="price" placeholder="Price">
+
+<input id="quantity" placeholder="Quantity">
+
+<button onclick="submitOrder()">Submit</button>
+
+<p id="message"></p>
+
+</div>
+
+<script src="frontend.js"></script>
+
+</body>
+
+</html>
